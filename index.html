@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Happy Teddy Day ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+<div class="hearts"></div>
+<div class="confetti" id="confetti"></div>
+
+<audio id="bgMusic" loop>
+  <source src="https://cdn.pixabay.com/audio/2022/10/16/audio_12b6b6b6b6.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<button id="musicToggle" class="music-toggle" aria-label="Toggle music">🎵</button>
+
+
+<div class="hero">
+  <h1>Happy Teddy Day! 🧸</h1>
+  <p>To the cutest teddy in my life, here’s something special for you.</p>
+  <button id="mainBtn">Open Your Teddy Gallery</button>
+</div>
+
+<section class="gallery hidden fade" id="catGallery">
+  <h2>Your Teddy 🐱</h2>
+  <div class="grid">
+    <img src="images/cat1.jpg">
+    <img src="images/cat2.jpg">
+    <img src="images/cat3.jpg">
+    <img src="images/cat4.jpg">
+    <img src="images/cat5.jpg">
+    <img src="images/cat6.jpg">
+    <img src="images/cat7.jpg">
+    <img src="images/cat8.jpg">
+    <img src="images/cat9.jpg">
+  </div>
+  <button id="nextBtn" class="next-btn">Next</button>
+</section>
+
+<section class="message hidden fade" id="meTeddy">
+  <h2>You are my Teddy 🤍</h2>
+  <img src="images/myteddy.jpg" class="me-img">
+  <p>
+    If I could choose a teddy for life,<br>
+    it would always be you.<br><br>
+    Not just for Teddy Day,<br>
+    but for every day.<br><br>
+    Happy Teddy Day, my love!
+  </p>
+</section>
+
+
+<footer class="footer">
+  <p>Made with ❤️ for my teddy | 10 Feb 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
